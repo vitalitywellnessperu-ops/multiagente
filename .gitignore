@@ -1,0 +1,13 @@
+# Datos de clientes (información sensible de pacientes)
+# Se ignoran las subcarpetas de cada cliente, pero se conserva el template
+clientes/*/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# OS
+.DS_Store
+Thumbs.db

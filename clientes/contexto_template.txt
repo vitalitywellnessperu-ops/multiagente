@@ -1,0 +1,57 @@
+================================================================
+VITALITY — CONTEXTO DEL CLIENTE (Plan Elite)
+Archivo: contexto_[nombre].txt
+Instrucción: Llena todos los campos marcados con * antes de correr el agente.
+Los campos sin * son opcionales pero suman contexto al plan.
+================================================================
+
+--- IDENTIDAD ---
+* Nombre completo:
+* Edad:
+* Sexo: (Masculino / Femenino)
+* Peso actual (kg):
+* % grasa corporal: (especifica el método: DEXA / bioimpedancia / estimación)
+  Talla (cm):
+
+--- ENTRENAMIENTO ACTUAL ---
+* Sesiones de gym por semana:
+* Nivel de entrenamiento: (Principiante / Intermedio / Avanzado)
+  Otras actividades físicas: (deporte, cardio, etc. — frecuencia semanal)
+  Lesiones activas o limitaciones físicas:
+
+--- SÍNTOMAS Y SALUD SUBJETIVA ---
+* Síntomas principales: (en sus palabras — escribe "Ninguno" si no reporta)
+  Energía percibida (1-10):
+  Digestión: (Sin problemas / Hinchazón / Tránsito lento / Reflujo / Otro)
+
+--- MEDICAMENTOS, SUPLEMENTOS Y ALERGIAS ---
+* Medicamentos actuales: (nombre y dosis — escribe "Ninguno" si no toma)
+* Suplementos actuales: (lista con dosis — escribe "Ninguno" si no toma)
+* Alergias o intolerancias alimentarias confirmadas: (escribe "Ninguna" si no tiene)
+  Alimentos que no consume por preferencia (no alergias):
+  Anticonceptivos u hormonales (mujeres):
+
+--- ESTRÉS Y ESTILO DE VIDA ---
+* Nivel de estrés percibido: (Bajo / Medio / Alto)
+  Fuentes principales de estrés: (Trabajo / Familia / Finanzas / Otro)
+  Consume alcohol: (No / Social ocasional / Frecuente)
+  Fuma o vapea: (No / Sí / Exfumador)
+
+--- HISTORIAL CLÍNICO ---
+  Diagnósticos médicos activos:
+  Cirugías o condiciones pasadas relevantes:
+  Hallazgos genéticos conocidos: (MTHFR, MTR, MTRR, COMT, APOE u otros)
+  Antecedentes familiares relevantes:
+
+--- OBJETIVOS Y MOTIVACIÓN ---
+* Objetivo del cliente (en sus palabras):
+* Objetivo clínico Vitality (tu lectura como coach):
+  Intentos previos relevantes:
+
+--- NOTAS DEL COACH ---
+  Observaciones de la consulta inicial:
+  Alertas para el agente (algo que todos los entregables deben considerar):
+
+================================================================
+FIN DEL TEMPLATE
+================================================================
